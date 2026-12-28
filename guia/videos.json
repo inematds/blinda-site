@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "dJU0ysfv8PQ",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Blinda Site: faça a sua IA procurar o que ficou exposto no seu site #shorts",
+   "data": "2026-12-28",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "yLHhsWNTwK4",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -9,7 +19,7 @@
    "titulo": "Seu site funciona, mas o que ficou exposto? Blinda Site: ache e corrija com backup",
    "data": "2026-12-26",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
